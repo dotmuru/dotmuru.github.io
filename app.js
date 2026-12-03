@@ -26,6 +26,7 @@ function updateReader() {
   $('#previous').disabled = current === 0;
   $('#next').disabled = current === manifest.pageCount-1;
   $('#open-book').hidden = current !== 0;
+  $('#download-pdf').hidden = current !== manifest.pageCount-1;
   $('#interaction-hint').textContent = current===0 ? 'Clique na capa para abrir' : flip.getOrientation()==='portrait' ? 'Deslize para folhear' : 'Arraste os cantos ou use ← →';
   loadNearby();
 }
