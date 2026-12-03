@@ -2,8 +2,8 @@
   "edition": "2026",
   "title": "Arquitetura e Interiores",
   "author": "Murílio Gonçalves",
-  "pdfPages": 35,
-  "pageCount": 68,
+  "pdfPages": 37,
+  "pageCount": 72,
   "aspectRatio": 0.7070709838804088,
   "pages": [
     {
@@ -679,10 +679,50 @@
     {
       "number": 68,
       "pdfPage": 35,
-      "side": "single",
+      "side": "left",
       "src": "assets/2026/page-68.webp",
       "large": "assets/2026/page-68-large.webp",
       "thumb": "assets/2026/page-68-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 69,
+      "pdfPage": 35,
+      "side": "right",
+      "src": "assets/2026/page-69.webp",
+      "large": "assets/2026/page-69-large.webp",
+      "thumb": "assets/2026/page-69-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 70,
+      "pdfPage": 36,
+      "side": "left",
+      "src": "assets/2026/page-70.webp",
+      "large": "assets/2026/page-70-large.webp",
+      "thumb": "assets/2026/page-70-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 71,
+      "pdfPage": 36,
+      "side": "right",
+      "src": "assets/2026/page-71.webp",
+      "large": "assets/2026/page-71-large.webp",
+      "thumb": "assets/2026/page-71-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 72,
+      "pdfPage": 37,
+      "side": "single",
+      "src": "assets/2026/page-72.webp",
+      "large": "assets/2026/page-72-large.webp",
+      "thumb": "assets/2026/page-72-thumb.webp",
       "width": 1200,
       "height": 1697
     }
