@@ -39,6 +39,9 @@ main { flex: none; display: flex; flex-direction: column; min-height: 0; }
 .reader-controls { height: 50px; display: flex; align-items: center; justify-content: center; gap: 24px; }
 .arrow-button { width: 44px; height: 40px; display: grid; place-items: center; padding: 0; }
 .arrow-button svg { width: 24px; height: 13px; }
+.reading-position { min-width: 130px; text-align: center; }
+#page-indicator { font: var(--font-secondary-weight) 12px var(--font-secondary); }
+.page-total { display: block; font-size: 7px; letter-spacing: 1.25px; color: var(--muted); margin-top: 5px; }
 .reader-bottom { position: relative; height: 36px; margin: 0 4.5vw; display: flex; align-items: center; justify-content: center; gap: 18px; }
 #interaction-hint { font-size: 9px; color: var(--muted); }
 .open-button { padding: 5px 0; font-size: 9px; display: inline-flex; gap: 10px; align-items: center; }
@@ -60,8 +63,7 @@ h1 { font: var(--font-secondary-weight) 40px var(--font-secondary); letter-spaci
 .chapters button > span, .chapters small { font: var(--font-primary-weight) 8px var(--font-primary); letter-spacing: 1px; color: var(--muted); }
 #thumbnails:not([hidden]) { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 20px; }
 #thumbnails button { padding: 0; text-align: left; font-size: 9px; color: var(--muted); }
-#thumbnails .thumbnail-preview { display: block; position: relative; margin-bottom: 7px; }
-#thumbnails img { width: 100%; display: block; background: white; }
+#thumbnails img { width: 100%; display: block; margin-bottom: 7px; background: white; }
 #zoom-panel { padding: 0; width: 96vw; max-width: 1800px; height: 94svh; max-height: 94svh; overflow: hidden; }
 #zoom-panel[open] { display: flex; flex-direction: column; }
 .zoom-toolbar { display: flex; align-items: center; justify-content: space-between; padding: 10px 20px; border-bottom: 1px solid var(--line); gap: 12px; flex: none; font-size: 11px; }
@@ -71,8 +73,7 @@ h1 { font: var(--font-secondary-weight) 40px var(--font-secondary); letter-spaci
 #zoom-viewport { overflow: auto; flex: 1; cursor: grab; touch-action: pan-x pan-y; background: var(--color-zoom-background); }
 #zoom-viewport.dragging { cursor: grabbing; }
 #zoom-images { display: flex; align-items: flex-start; width: 100%; min-height: 100%; padding: 30px; gap: 1px; }
-#zoom-images .zoom-page { position: relative; flex: 1 1 0; min-width: 0; }
-#zoom-images img { display: block; width: 100%; height: auto; box-shadow: 0 3px 12px color-mix(in srgb, var(--color-shadow) 4%, transparent); user-select: none; -webkit-user-drag: none; }
+#zoom-images img { display: block; flex: 1; width: 0; min-width: 0; box-shadow: 0 3px 12px color-mix(in srgb, var(--color-shadow) 4%, transparent); user-select: none; -webkit-user-drag: none; }
 .zoom-hint { font-size: 9px; margin: 0; padding: 10px; text-align: center; color: var(--muted); flex: none; }
 #reader:fullscreen { overflow: auto; background: var(--bg); }
 [hidden] { display: none !important; }
@@ -101,6 +102,9 @@ h1 { font: var(--font-secondary-weight) 40px var(--font-secondary); letter-spaci
   .edition-caption { font-size: 8px; }
   #stage { height: calc(100svh - 176px); min-height: 290px; }
   .reader-controls { height: 44px; gap: 16px; }
+  .reading-position { min-width: 126px; }
+  #page-indicator { font-size: 11px; }
+  .page-total { font-size: 6.5px; letter-spacing: 1px; }
   .reader-bottom { height: 26px; margin: 0 22px; justify-content: flex-start; gap: 14px; }
   #interaction-hint { display: none; }
   .reading-tools { gap: 8px; }
@@ -128,3 +132,4 @@ h1 { font: var(--font-secondary-weight) 40px var(--font-secondary); letter-spaci
 
 /* Theme controls the interface, never the PDF pages. */
 .arrow-button, .icon-button, .text-button, .open-button { color: var(--color-controls); background-color: var(--color-control-background); }
+.reading-position { color: var(--color-controls); }

@@ -18,8 +18,11 @@ function loadNearby() {
 function updateReader() {
   if (!flip || rebuilding) return;
   current = flip.getCurrentPageIndex();
+  const visible = visibleIndices();
   host.dataset.orientation = flip.getOrientation();
   host.dataset.position = current === 0 ? 'front' : current === manifest.pageCount-1 ? 'back' : 'open';
+  $('#page-indicator').textContent = current===0 ? 'Capa' : current===manifest.pageCount-1 ? 'Contracapa' : 'Páginas '+visible.map(i=>String(i+1).padStart(2,'0')).join(' — ');
+  if(flip.getOrientation()==='portrait' && current>0 && current<manifest.pageCount-1) $('#page-indicator').textContent = 'Página '+String(current+1).padStart(2,'0');
   $('#previous').disabled = current === 0;
   $('#next').disabled = current === manifest.pageCount-1;
   $('#open-book').hidden = current !== 0;
@@ -64,7 +67,7 @@ indexDialog.addEventListener('click',event=>{
 });
 $('#show-thumbnails').addEventListener('click',()=>{
   const container=$('#thumbnails');container.hidden=!container.hidden;$('#show-thumbnails').setAttribute('aria-expanded',String(!container.hidden));
-  if(container.childElementCount===0)for(const p of manifest.pages){const pageIndex=p.number-1;const button=document.createElement('button');button.dataset.page=pageIndex;button.setAttribute('aria-label','Ir para página '+p.number);const preview=document.createElement('span');preview.className='thumbnail-preview';const img=document.createElement('img');img.src=p.thumb;img.alt='Miniatura da página '+p.number;img.loading='lazy';preview.append(img);button.append(preview,document.createTextNode(String(p.number).padStart(2,'0')));container.append(button);}
+  if(container.childElementCount===0)for(const p of manifest.pages){const button=document.createElement('button');button.dataset.page=p.number-1;button.setAttribute('aria-label','Ir para página '+p.number);const img=document.createElement('img');img.src=p.thumb;img.alt='Miniatura da página '+p.number;img.loading='lazy';button.append(img,document.createTextNode(String(p.number).padStart(2,'0')));container.append(button);}
 });
 async function toggleFullscreen(){
   try{if(document.fullscreenElement)await document.exitFullscreen();else if($('#reader').requestFullscreen)await $('#reader').requestFullscreen();}
@@ -80,7 +83,7 @@ function setZoom(value){
 }
 function showZoom(){
   if(!manifest)return;const indices=visibleIndices();const container=$('#zoom-images');container.innerHTML='';container.style.width='100%';
-  for(const i of indices){const page=document.createElement('div');page.className='zoom-page';const img=document.createElement('img');img.src=manifest.pages[i].large;img.alt='Ampliação da página '+(i+1);img.draggable=false;page.append(img);container.append(page);}
+  for(const i of indices){const img=document.createElement('img');img.src=manifest.pages[i].large;img.alt='Ampliação da página '+(i+1);img.draggable=false;container.append(img);}
   $('#zoom-label').textContent=indices.length>1?'Páginas '+indices.map(i=>i+1).join(' — '):'Página '+(indices[0]+1);
   $('#zoom-range').value=100;$('#zoom-percent').textContent='100%';zoomDialog.showModal();$('#zoom-viewport').scrollTo(0,0);
 }
@@ -123,6 +126,6 @@ document.addEventListener('keydown',event=>{
 });
 window.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(manifest)buildBook();},180);});
 (async()=>{
-  try{const response=await fetch('book.json');if(!response.ok)throw Error('Metadados indisponíveis');manifest=await response.json();if(!window.St?.PageFlip)throw Error('Biblioteca indisponível');buildBook();await host.querySelector('img').decode();$('#loading').hidden=true;}
+  try{const response=await fetch('book.json');if(!response.ok)throw Error('Metadados indisponíveis');manifest=await response.json();if(!window.St?.PageFlip)throw Error('Biblioteca indisponível');$('#total').textContent=manifest.pageCount;buildBook();await host.querySelector('img').decode();$('#loading').hidden=true;}
   catch(error){console.error(error);$('#loading').textContent='Não foi possível carregar o livro. Recarregue a página ou verifique os arquivos locais.';}
 })();
