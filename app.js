@@ -3,13 +3,6 @@ const $ = (selector) => document.querySelector(selector);
 let manifest, flip, current = 0, rebuilding = false, resizeTimer;
 const stage = $('#stage'), host = $('#book-host');
 const indexDialog = $('#index-panel'), zoomDialog = $('#zoom-panel');
-const pagesWithProjectYear = new Set([3, 15]);
-function addProjectYearMask(parent) {
-  const mask = document.createElement('span');
-  mask.className = 'project-year-mask';
-  mask.setAttribute('aria-hidden', 'true');
-  parent.append(mask);
-}
 function visibleIndices() {
   if (!manifest) return [];
   if (flip?.getOrientation() === 'portrait' || current === 0 || current === manifest.pageCount - 1) return [current];
@@ -54,7 +47,7 @@ function buildBook() {
     if(i===0||i===manifest.pageCount-1) element.dataset.density='hard';
     const img=document.createElement('img'); img.alt=(i===0?'Capa':i===manifest.pageCount-1?'Contracapa':'Página '+page.number)+' do portfólio 2026 de Murílio Gonçalves';img.width=page.width;img.height=page.height;img.draggable=false;img.decoding='async';
     if(Math.abs(i-current)<6){img.src=page.src; if(i===current)img.fetchPriority='high';}
-    element.append(img);if(pagesWithProjectYear.has(i))addProjectYearMask(element);book.append(element);return element;
+    element.append(img);book.append(element);return element;
   });
   flip=new St.PageFlip(book,{width,height:pageHeight,size:'fixed',autoSize:false,usePortrait:true,showCover:true,drawShadow:true,maxShadowOpacity:.22,flippingTime:matchMedia('(prefers-reduced-motion: reduce)').matches?180:850,mobileScrollSupport:false,showPageCorners:true,startPage:current,clickEventForward:true,swipeDistance:35});
   flip.on('flip',updateReader);flip.on('changeOrientation',updateReader);flip.on('init',updateReader);
@@ -71,7 +64,7 @@ indexDialog.addEventListener('click',event=>{
 });
 $('#show-thumbnails').addEventListener('click',()=>{
   const container=$('#thumbnails');container.hidden=!container.hidden;$('#show-thumbnails').setAttribute('aria-expanded',String(!container.hidden));
-  if(container.childElementCount===0)for(const p of manifest.pages){const pageIndex=p.number-1;const button=document.createElement('button');button.dataset.page=pageIndex;button.setAttribute('aria-label','Ir para página '+p.number);const preview=document.createElement('span');preview.className='thumbnail-preview';const img=document.createElement('img');img.src=p.thumb;img.alt='Miniatura da página '+p.number;img.loading='lazy';preview.append(img);if(pagesWithProjectYear.has(pageIndex))addProjectYearMask(preview);button.append(preview,document.createTextNode(String(p.number).padStart(2,'0')));container.append(button);}
+  if(container.childElementCount===0)for(const p of manifest.pages){const pageIndex=p.number-1;const button=document.createElement('button');button.dataset.page=pageIndex;button.setAttribute('aria-label','Ir para página '+p.number);const preview=document.createElement('span');preview.className='thumbnail-preview';const img=document.createElement('img');img.src=p.thumb;img.alt='Miniatura da página '+p.number;img.loading='lazy';preview.append(img);button.append(preview,document.createTextNode(String(p.number).padStart(2,'0')));container.append(button);}
 });
 async function toggleFullscreen(){
   try{if(document.fullscreenElement)await document.exitFullscreen();else if($('#reader').requestFullscreen)await $('#reader').requestFullscreen();}
@@ -87,7 +80,7 @@ function setZoom(value){
 }
 function showZoom(){
   if(!manifest)return;const indices=visibleIndices();const container=$('#zoom-images');container.innerHTML='';container.style.width='100%';
-  for(const i of indices){const page=document.createElement('div');page.className='zoom-page';const img=document.createElement('img');img.src=manifest.pages[i].large;img.alt='Ampliação da página '+(i+1);img.draggable=false;page.append(img);if(pagesWithProjectYear.has(i))addProjectYearMask(page);container.append(page);}
+  for(const i of indices){const page=document.createElement('div');page.className='zoom-page';const img=document.createElement('img');img.src=manifest.pages[i].large;img.alt='Ampliação da página '+(i+1);img.draggable=false;page.append(img);container.append(page);}
   $('#zoom-label').textContent=indices.length>1?'Páginas '+indices.map(i=>i+1).join(' — '):'Página '+(indices[0]+1);
   $('#zoom-range').value=100;$('#zoom-percent').textContent='100%';zoomDialog.showModal();$('#zoom-viewport').scrollTo(0,0);
 }

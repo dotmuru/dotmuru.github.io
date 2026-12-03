@@ -35,7 +35,6 @@ main { flex: none; display: flex; flex-direction: column; min-height: 0; }
 #book { width: 100%; height: 100%; box-shadow: 1px 1px 0 #e5e3de, 2px 2px 0 #fff, 3px 3px 0 #e5e3de; border-radius: 0 1px 1px 0; }
 #book-host[data-position='front'] #book, #book-host[data-position='back'] #book { box-shadow: none; }
 .page{background:#fff;overflow:hidden;position:relative}.page img{display:block;width:100%;height:100%;object-fit:fill;user-select:none;-webkit-user-drag:none}.page::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#00000008,transparent 6%,transparent 94%,#00000005)}.page[data-density="hard"]::after{background:linear-gradient(90deg,#0000000a,transparent 6%)}.page.--left::after{background:linear-gradient(90deg,transparent 92%,#00000012)}.page.--right::after{background:linear-gradient(90deg,#00000010,transparent 8%)}
-.project-year-mask{position:absolute;z-index:5;left:6.5%;top:85.5%;width:19%;height:6.5%;background:#fff;pointer-events:none}
 #loading { position: absolute; font: italic var(--font-secondary-weight) 15px var(--font-secondary); color: var(--muted); text-align: center; max-width: 70%; }
 .reader-controls { height: 50px; display: flex; align-items: center; justify-content: center; gap: 24px; }
 .arrow-button { width: 44px; height: 40px; display: grid; place-items: center; padding: 0; }
