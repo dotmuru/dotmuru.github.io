@@ -14,13 +14,9 @@
 @media(hover:hover) and (pointer:fine){.book-only .reader-controls,.book-only .reading-tools{opacity:.35;transition:opacity .2s}.book-only .reader-controls:hover,.book-only .reader-controls:focus-within,.book-only .reading-tools:hover,.book-only .reading-tools:focus-within{opacity:1}.book-only .reader-controls button,.book-only .reading-tools button{opacity:1}}
 @media(max-width:700px){.book-only #stage{padding:38px 8px 44px}.book-brand{left:max(12px,env(safe-area-inset-left))}.book-brand img{width:86px}.book-only .reader-controls{left:max(10px,env(safe-area-inset-left));transform:none;gap:5px}.book-only .reading-position{min-width:90px}.book-only .reader-bottom{right:max(10px,env(safe-area-inset-right))}.book-only .arrow-button{width:32px}.book-only .reading-tools{gap:3px}}
 @media(prefers-reduced-motion:reduce){.book-only .reader-controls,.book-only .reading-tools{transition:none}}
-/* Fontes do portfólio, usadas no índice. */
-@font-face{font-family:"DM Sans Portfolio";src:url(assets/fonts/DMSans-ExtraLight.ttf);font-weight:200;font-display:swap}
-@font-face{font-family:"DM Sans Portfolio";src:url(assets/fonts/DMSans-Regular.ttf);font-weight:400;font-display:swap}
-@font-face{font-family:"DM Sans Portfolio";src:url(assets/fonts/DMSans-Bold.ttf);font-weight:700;font-display:swap}
-@font-face{font-family:"Bodoni Portfolio";src:url(assets/fonts/BodoniModa-Black.ttf);font-weight:900;font-display:swap}
 /* Índice igual ao da página 2 do portfólio. */
-#index-panel h1{font:900 46px/1.1 "Bodoni Portfolio",serif;letter-spacing:0;color:#231f20;margin:8px 0 26px}
+#index-panel h1{font:900 46px/1.1 "Bodoni Portfolio",serif;letter-spacing:0;color:#231f20;margin:0}
+#index-panel .panel-heading{margin-bottom:24px}
 #index-panel .chapters{margin:0 0 24px}
 #index-panel .chapters button{font-family:"DM Sans Portfolio",sans-serif;font-size:16px;line-height:1.2;color:#4d4d4d;border:0;width:100%;text-align:left}
 #index-panel .chapters button.cover{display:block;font-weight:700;padding:3px 0;margin-top:14px}
@@ -31,4 +27,4 @@
 #index-panel .chapters small{font:200 15px "DM Sans Portfolio",sans-serif;letter-spacing:0;color:#4d4d4d;white-space:nowrap}
 #index-panel .chapters button:hover,#index-panel .chapters button:hover small{color:#000}
 #index-panel .chapters button.project:hover b,#index-panel .chapters button.cover:hover{text-decoration:underline;text-underline-offset:3px}
-@media(max-width:700px){#index-panel h1{font-size:38px;margin-bottom:20px}#index-panel .chapters button{font-size:15px}#index-panel .chapters button.cover,#index-panel .chapters button.project{padding:5px 0}#index-panel .chapters small{font-size:14px}}
+@media(max-width:700px){#index-panel h1{font-size:38px}#index-panel .chapters button{font-size:15px}#index-panel .chapters button.cover,#index-panel .chapters button.project{padding:5px 0}#index-panel .chapters small{font-size:14px}}

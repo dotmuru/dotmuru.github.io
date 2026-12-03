@@ -1,11 +1,11 @@
 /* Tema salvo pelo personalizador local. Fonte: theme.json. */
 :root {
-  --font-primary: "Georgia", monospace;
-  --font-secondary: "Georgia", sans-serif;
-  --font-primary-weight: 500;
-  --font-secondary-weight: 300;
+  --font-primary: "DM Sans Portfolio", sans-serif;
+  --font-secondary: "DM Sans Portfolio", sans-serif;
+  --font-primary-weight: 400;
+  --font-secondary-weight: 400;
   --header-font-size: 18px;
-  --header-font-weight: 800;
+  --header-font-weight: 700;
   --color-background: #ffffff;
   --color-text: #171716;
   --color-muted: #ffffff;

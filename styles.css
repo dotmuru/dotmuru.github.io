@@ -1,3 +1,8 @@
+/* Fontes do portfólio. */
+@font-face{font-family:"DM Sans Portfolio";src:url(assets/fonts/DMSans-ExtraLight.ttf);font-weight:200;font-display:swap}
+@font-face{font-family:"DM Sans Portfolio";src:url(assets/fonts/DMSans-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:"DM Sans Portfolio";src:url(assets/fonts/DMSans-Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:"Bodoni Portfolio";src:url(assets/fonts/BodoniModa-Black.ttf);font-weight:900;font-display:swap}
 :root {
   --paper: #fff;
   --ink: var(--color-text);
@@ -133,3 +138,6 @@ h1 { font: var(--font-secondary-weight) 40px var(--font-secondary); letter-spaci
 /* Theme controls the interface, never the PDF pages. */
 .arrow-button, .icon-button, .text-button, .open-button { color: var(--color-controls); background-color: transparent; }
 .reading-position { color: var(--color-controls); }
+/* Títulos como no portfólio. */
+.info-page h1{font-family:"Bodoni Portfolio",serif;font-weight:900;letter-spacing:0}
+.info-page h2{font-weight:700}
