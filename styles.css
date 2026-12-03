@@ -133,7 +133,3 @@ h1 { font: var(--font-secondary-weight) 40px var(--font-secondary); letter-spaci
 /* Theme controls the interface, never the PDF pages. */
 .arrow-button, .icon-button, .text-button, .open-button { color: var(--color-controls); background-color: transparent; }
 .reading-position { color: var(--color-controls); }
-
-/* indice: capas em destaque e projetos em peso leve */
-.chapters button.cover { font-weight: 700; font-size: 18px; margin-top: 12px; }
-.chapters button.project { font-weight: 400; font-size: 15px; padding: 11px 0 11px 22px; }
