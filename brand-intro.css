@@ -5,6 +5,7 @@
 .brand-intro-logo,.brand-intro-logo *{stroke:none;filter:none;box-shadow:none;text-shadow:none}
 #brand-intro-word{fill:#000}
 .brand-intro-skip{position:absolute;bottom:max(28px,env(safe-area-inset-bottom));right:max(28px,env(safe-area-inset-right));display:inline-flex;align-items:center;gap:18px;background:none;border:0;padding:8px 0;color:#777;font:400 11px "DM Sans Portfolio",sans-serif;letter-spacing:.25px;cursor:pointer;text-shadow:none;box-shadow:none}
+.brand-intro-skip svg{width:24px;height:13px}
 .brand-intro-skip:hover{color:#000}
 .brand-intro-skip:focus-visible{outline:1px solid #777;outline-offset:6px}
 body.brand-intro-active{overflow:hidden}

@@ -10,6 +10,7 @@
  const replay=new URL(location.href).searchParams.get('abertura')==='1';
  let seen=false;
  try{seen=sessionStorage.getItem('muru-opening-seen')==='1';}catch{}
+ if(/^#pagina-\d+$/.test(location.hash)&&!replay)return;
  if(seen&&!replay)return;
  const previousInert=reader?.inert;
  const previousFocus=document.activeElement;

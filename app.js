@@ -127,6 +127,6 @@ document.addEventListener('keydown',event=>{
 });
 window.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(manifest)buildBook();},180);});
 (async()=>{
-  try{const response=await fetch('book.json'+version,{cache:'no-cache'});if(!response.ok)throw Error('Metadados indisponíveis');manifest=await response.json();for(const p of manifest.pages)for(const k of ['src','large','thumb'])p[k]+=version;if(!window.St?.PageFlip)throw Error('Biblioteca indisponível');$('#total').textContent=manifest.pageCount;buildBook();await host.querySelector('img').decode();$('#loading').hidden=true;}
+  try{const response=await fetch('book.json'+version,{cache:'no-cache'});if(!response.ok)throw Error('Metadados indisponíveis');manifest=await response.json();for(const p of manifest.pages)for(const k of ['src','large','thumb'])p[k]+=version;if(!window.St?.PageFlip)throw Error('Biblioteca indisponível');$('#total').textContent=manifest.pageCount;const start=location.hash.match(/^#pagina-(\d+)$/);if(start)current=Math.min(manifest.pageCount,Math.max(1,Number(start[1])))-1;buildBook();await host.querySelector('[data-index="'+current+'"] img').decode();$('#loading').hidden=true;}
   catch(error){console.error(error);$('#loading').textContent='Não foi possível carregar o livro. Recarregue a página ou verifique os arquivos locais.';}
 })();
