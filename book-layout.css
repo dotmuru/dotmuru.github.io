@@ -14,16 +14,13 @@
 @media(hover:hover) and (pointer:fine){.book-only .reader-controls,.book-only .reading-tools{opacity:.35;transition:opacity .2s}.book-only .reader-controls:hover,.book-only .reader-controls:focus-within,.book-only .reading-tools:hover,.book-only .reading-tools:focus-within{opacity:1}.book-only .reader-controls button,.book-only .reading-tools button{opacity:1}}
 @media(max-width:700px){.book-only #stage{padding:38px 8px 44px}.book-brand{left:max(12px,env(safe-area-inset-left))}.book-brand img{width:86px}.book-only .reader-controls{left:max(10px,env(safe-area-inset-left));transform:none;gap:5px}.book-only .reading-position{min-width:90px}.book-only .reader-bottom{right:max(10px,env(safe-area-inset-right))}.book-only .arrow-button{width:32px}.book-only .reading-tools{gap:3px}}
 @media(prefers-reduced-motion:reduce){.book-only .reader-controls,.book-only .reading-tools{transition:none}}
-/* Fontes do portfólio, usadas no índice e no botão Download. */
+/* Fontes do portfólio, usadas no índice. */
 @font-face{font-family:"DM Sans Portfolio";src:url(assets/fonts/DMSans-ExtraLight.ttf);font-weight:200;font-display:swap}
 @font-face{font-family:"DM Sans Portfolio";src:url(assets/fonts/DMSans-Regular.ttf);font-weight:400;font-display:swap}
 @font-face{font-family:"DM Sans Portfolio";src:url(assets/fonts/DMSans-Bold.ttf);font-weight:700;font-display:swap}
 @font-face{font-family:"Bodoni Portfolio";src:url(assets/fonts/BodoniModa-Black.ttf);font-weight:900;font-display:swap}
-/* Download do PDF, visível só na última página. */
-.download-pdf{position:fixed;left:50%;bottom:calc(max(7px,env(safe-area-inset-bottom)) + 46px);transform:translateX(-50%);z-index:20;padding:8px 18px;border:1px solid var(--color-controls);background:var(--color-background);color:#4d4d4d;font:400 13px "DM Sans Portfolio",sans-serif;text-decoration:none;white-space:nowrap}
-@media(hover:hover) and (pointer:fine){.download-pdf{border-color:color-mix(in srgb,var(--color-controls) 35%,transparent);transition:border-color .2s,color .2s}}
-.download-pdf:hover,.download-pdf:focus-visible{border-color:var(--color-controls);color:var(--color-controls)}
-.download-pdf[hidden]{display:none}
+/* Ícone de download do PDF, visível só na última página. */
+#download-pdf[hidden]{display:none}
 /* Índice igual ao da página 2 do portfólio. */
 #index-panel h1{font:900 46px/1.1 "Bodoni Portfolio",serif;letter-spacing:0;color:#231f20;margin:8px 0 26px}
 #index-panel .chapters{margin:0 0 24px}
