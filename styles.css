@@ -131,7 +131,7 @@ h1 { font: var(--font-secondary-weight) 40px var(--font-secondary); letter-spaci
 @media (prefers-reduced-motion: reduce) { #stage { animation: none; } #book-host { transition: none; } .site-nav a, .reader-controls button, .reading-tools button { transition: none; } }
 
 /* Theme controls the interface, never the PDF pages. */
-.arrow-button, .icon-button, .text-button, .open-button { color: var(--color-controls); background-color: var(--color-control-background); }
+.arrow-button, .icon-button, .text-button, .open-button { color: var(--color-controls); background-color: transparent; }
 .reading-position { color: var(--color-controls); }
 
 /* indice: capas em destaque e projetos em peso leve */
