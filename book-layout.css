@@ -19,8 +19,6 @@
 @font-face{font-family:"DM Sans Portfolio";src:url(assets/fonts/DMSans-Regular.ttf);font-weight:400;font-display:swap}
 @font-face{font-family:"DM Sans Portfolio";src:url(assets/fonts/DMSans-Bold.ttf);font-weight:700;font-display:swap}
 @font-face{font-family:"Bodoni Portfolio";src:url(assets/fonts/BodoniModa-Black.ttf);font-weight:900;font-display:swap}
-/* Ícone de download do PDF, visível só na última página. */
-#download-pdf[hidden]{display:none}
 /* Índice igual ao da página 2 do portfólio. */
 #index-panel h1{font:900 46px/1.1 "Bodoni Portfolio",serif;letter-spacing:0;color:#231f20;margin:8px 0 26px}
 #index-panel .chapters{margin:0 0 24px}
