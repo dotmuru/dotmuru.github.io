@@ -16,12 +16,14 @@ function loadNearby() {
     if (img && !img.getAttribute('src')) img.src = manifest.pages[i].src;
   }
 }
-let bookOpened=false;
+let bookOpened=false,readMark=0;
+function trackReading(visible){if(!window.goatcounter?.count||!manifest||!visible.length)return;const pct=(Math.max(...visible)+1)/manifest.pageCount*100;for(const m of [25,50,75,100]){if(pct>=m&&m>readMark){readMark=m;window.goatcounter.count({path:"livro-"+m,title:"Leu "+m+"% do livro",event:true});}}}
 function updateReader() {
   if (!flip || rebuilding) return;
   current = flip.getCurrentPageIndex();
   if(current>0&&!bookOpened&&window.goatcounter?.count){bookOpened=true;window.goatcounter.count({path:"abriu-livro",title:"Abriu o livro",event:true});}
   const visible = visibleIndices();
+  trackReading(visible);
   host.dataset.orientation = flip.getOrientation();
   host.dataset.position = current === 0 ? 'front' : current === manifest.pageCount-1 ? 'back' : 'open';
   $('#page-indicator').textContent = current===0 ? 'Capa' : current===manifest.pageCount-1 ? 'Contracapa' : 'Páginas '+visible.map(i=>String(i+1).padStart(2,'0')).join(' — ');
