@@ -16,9 +16,11 @@ function loadNearby() {
     if (img && !img.getAttribute('src')) img.src = manifest.pages[i].src;
   }
 }
+let bookOpened=false;
 function updateReader() {
   if (!flip || rebuilding) return;
   current = flip.getCurrentPageIndex();
+  if(current>0&&!bookOpened&&window.goatcounter?.count){bookOpened=true;window.goatcounter.count({path:"abriu-livro",title:"Abriu o livro",event:true});}
   const visible = visibleIndices();
   host.dataset.orientation = flip.getOrientation();
   host.dataset.position = current === 0 ? 'front' : current === manifest.pageCount-1 ? 'back' : 'open';
