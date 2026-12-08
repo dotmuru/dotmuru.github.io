@@ -28,7 +28,7 @@ jobs:
           for f in *.html *.css *.js *.json *.svg .nojekyll; do
             if [ -f "$f" ]; then cp "$f" _site/; fi
           done
-          for d in assets vendor; do
+          for d in assets vendor en; do
             if [ -d "$d" ]; then cp -r "$d" _site/; fi
           done
 

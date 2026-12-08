@@ -1,0 +1,730 @@
+{
+  "edition": "2026",
+  "title": "Architecture and Interiors",
+  "author": "Murílio Gonçalves",
+  "pdfPages": 37,
+  "pageCount": 72,
+  "aspectRatio": 0.7070709838804088,
+  "pages": [
+    {
+      "number": 1,
+      "pdfPage": 1,
+      "side": "single",
+      "src": "../assets/2026-en/page-01.webp",
+      "large": "../assets/2026-en/page-01-large.webp",
+      "thumb": "../assets/2026-en/page-01-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 2,
+      "pdfPage": 2,
+      "side": "left",
+      "src": "../assets/2026-en/page-02.webp",
+      "large": "../assets/2026-en/page-02-large.webp",
+      "thumb": "../assets/2026-en/page-02-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 3,
+      "pdfPage": 2,
+      "side": "right",
+      "src": "../assets/2026-en/page-03.webp",
+      "large": "../assets/2026-en/page-03-large.webp",
+      "thumb": "../assets/2026-en/page-03-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 4,
+      "pdfPage": 3,
+      "side": "left",
+      "src": "../assets/2026-en/page-04.webp",
+      "large": "../assets/2026-en/page-04-large.webp",
+      "thumb": "../assets/2026-en/page-04-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 5,
+      "pdfPage": 3,
+      "side": "right",
+      "src": "../assets/2026-en/page-05.webp",
+      "large": "../assets/2026-en/page-05-large.webp",
+      "thumb": "../assets/2026-en/page-05-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 6,
+      "pdfPage": 4,
+      "side": "left",
+      "src": "../assets/2026-en/page-06.webp",
+      "large": "../assets/2026-en/page-06-large.webp",
+      "thumb": "../assets/2026-en/page-06-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 7,
+      "pdfPage": 4,
+      "side": "right",
+      "src": "../assets/2026-en/page-07.webp",
+      "large": "../assets/2026-en/page-07-large.webp",
+      "thumb": "../assets/2026-en/page-07-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 8,
+      "pdfPage": 5,
+      "side": "left",
+      "src": "../assets/2026-en/page-08.webp",
+      "large": "../assets/2026-en/page-08-large.webp",
+      "thumb": "../assets/2026-en/page-08-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 9,
+      "pdfPage": 5,
+      "side": "right",
+      "src": "../assets/2026-en/page-09.webp",
+      "large": "../assets/2026-en/page-09-large.webp",
+      "thumb": "../assets/2026-en/page-09-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 10,
+      "pdfPage": 6,
+      "side": "left",
+      "src": "../assets/2026-en/page-10.webp",
+      "large": "../assets/2026-en/page-10-large.webp",
+      "thumb": "../assets/2026-en/page-10-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 11,
+      "pdfPage": 6,
+      "side": "right",
+      "src": "../assets/2026-en/page-11.webp",
+      "large": "../assets/2026-en/page-11-large.webp",
+      "thumb": "../assets/2026-en/page-11-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 12,
+      "pdfPage": 7,
+      "side": "left",
+      "src": "../assets/2026-en/page-12.webp",
+      "large": "../assets/2026-en/page-12-large.webp",
+      "thumb": "../assets/2026-en/page-12-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 13,
+      "pdfPage": 7,
+      "side": "right",
+      "src": "../assets/2026-en/page-13.webp",
+      "large": "../assets/2026-en/page-13-large.webp",
+      "thumb": "../assets/2026-en/page-13-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 14,
+      "pdfPage": 8,
+      "side": "left",
+      "src": "../assets/2026-en/page-14.webp",
+      "large": "../assets/2026-en/page-14-large.webp",
+      "thumb": "../assets/2026-en/page-14-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 15,
+      "pdfPage": 8,
+      "side": "right",
+      "src": "../assets/2026-en/page-15.webp",
+      "large": "../assets/2026-en/page-15-large.webp",
+      "thumb": "../assets/2026-en/page-15-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 16,
+      "pdfPage": 9,
+      "side": "left",
+      "src": "../assets/2026-en/page-16.webp",
+      "large": "../assets/2026-en/page-16-large.webp",
+      "thumb": "../assets/2026-en/page-16-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 17,
+      "pdfPage": 9,
+      "side": "right",
+      "src": "../assets/2026-en/page-17.webp",
+      "large": "../assets/2026-en/page-17-large.webp",
+      "thumb": "../assets/2026-en/page-17-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 18,
+      "pdfPage": 10,
+      "side": "left",
+      "src": "../assets/2026-en/page-18.webp",
+      "large": "../assets/2026-en/page-18-large.webp",
+      "thumb": "../assets/2026-en/page-18-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 19,
+      "pdfPage": 10,
+      "side": "right",
+      "src": "../assets/2026-en/page-19.webp",
+      "large": "../assets/2026-en/page-19-large.webp",
+      "thumb": "../assets/2026-en/page-19-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 20,
+      "pdfPage": 11,
+      "side": "left",
+      "src": "../assets/2026-en/page-20.webp",
+      "large": "../assets/2026-en/page-20-large.webp",
+      "thumb": "../assets/2026-en/page-20-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 21,
+      "pdfPage": 11,
+      "side": "right",
+      "src": "../assets/2026-en/page-21.webp",
+      "large": "../assets/2026-en/page-21-large.webp",
+      "thumb": "../assets/2026-en/page-21-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 22,
+      "pdfPage": 12,
+      "side": "left",
+      "src": "../assets/2026-en/page-22.webp",
+      "large": "../assets/2026-en/page-22-large.webp",
+      "thumb": "../assets/2026-en/page-22-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 23,
+      "pdfPage": 12,
+      "side": "right",
+      "src": "../assets/2026-en/page-23.webp",
+      "large": "../assets/2026-en/page-23-large.webp",
+      "thumb": "../assets/2026-en/page-23-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 24,
+      "pdfPage": 13,
+      "side": "left",
+      "src": "../assets/2026-en/page-24.webp",
+      "large": "../assets/2026-en/page-24-large.webp",
+      "thumb": "../assets/2026-en/page-24-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 25,
+      "pdfPage": 13,
+      "side": "right",
+      "src": "../assets/2026-en/page-25.webp",
+      "large": "../assets/2026-en/page-25-large.webp",
+      "thumb": "../assets/2026-en/page-25-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 26,
+      "pdfPage": 14,
+      "side": "left",
+      "src": "../assets/2026-en/page-26.webp",
+      "large": "../assets/2026-en/page-26-large.webp",
+      "thumb": "../assets/2026-en/page-26-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 27,
+      "pdfPage": 14,
+      "side": "right",
+      "src": "../assets/2026-en/page-27.webp",
+      "large": "../assets/2026-en/page-27-large.webp",
+      "thumb": "../assets/2026-en/page-27-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 28,
+      "pdfPage": 15,
+      "side": "left",
+      "src": "../assets/2026-en/page-28.webp",
+      "large": "../assets/2026-en/page-28-large.webp",
+      "thumb": "../assets/2026-en/page-28-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 29,
+      "pdfPage": 15,
+      "side": "right",
+      "src": "../assets/2026-en/page-29.webp",
+      "large": "../assets/2026-en/page-29-large.webp",
+      "thumb": "../assets/2026-en/page-29-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 30,
+      "pdfPage": 16,
+      "side": "left",
+      "src": "../assets/2026-en/page-30.webp",
+      "large": "../assets/2026-en/page-30-large.webp",
+      "thumb": "../assets/2026-en/page-30-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 31,
+      "pdfPage": 16,
+      "side": "right",
+      "src": "../assets/2026-en/page-31.webp",
+      "large": "../assets/2026-en/page-31-large.webp",
+      "thumb": "../assets/2026-en/page-31-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 32,
+      "pdfPage": 17,
+      "side": "left",
+      "src": "../assets/2026-en/page-32.webp",
+      "large": "../assets/2026-en/page-32-large.webp",
+      "thumb": "../assets/2026-en/page-32-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 33,
+      "pdfPage": 17,
+      "side": "right",
+      "src": "../assets/2026-en/page-33.webp",
+      "large": "../assets/2026-en/page-33-large.webp",
+      "thumb": "../assets/2026-en/page-33-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 34,
+      "pdfPage": 18,
+      "side": "left",
+      "src": "../assets/2026-en/page-34.webp",
+      "large": "../assets/2026-en/page-34-large.webp",
+      "thumb": "../assets/2026-en/page-34-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 35,
+      "pdfPage": 18,
+      "side": "right",
+      "src": "../assets/2026-en/page-35.webp",
+      "large": "../assets/2026-en/page-35-large.webp",
+      "thumb": "../assets/2026-en/page-35-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 36,
+      "pdfPage": 19,
+      "side": "left",
+      "src": "../assets/2026-en/page-36.webp",
+      "large": "../assets/2026-en/page-36-large.webp",
+      "thumb": "../assets/2026-en/page-36-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 37,
+      "pdfPage": 19,
+      "side": "right",
+      "src": "../assets/2026-en/page-37.webp",
+      "large": "../assets/2026-en/page-37-large.webp",
+      "thumb": "../assets/2026-en/page-37-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 38,
+      "pdfPage": 20,
+      "side": "left",
+      "src": "../assets/2026-en/page-38.webp",
+      "large": "../assets/2026-en/page-38-large.webp",
+      "thumb": "../assets/2026-en/page-38-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 39,
+      "pdfPage": 20,
+      "side": "right",
+      "src": "../assets/2026-en/page-39.webp",
+      "large": "../assets/2026-en/page-39-large.webp",
+      "thumb": "../assets/2026-en/page-39-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 40,
+      "pdfPage": 21,
+      "side": "left",
+      "src": "../assets/2026-en/page-40.webp",
+      "large": "../assets/2026-en/page-40-large.webp",
+      "thumb": "../assets/2026-en/page-40-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 41,
+      "pdfPage": 21,
+      "side": "right",
+      "src": "../assets/2026-en/page-41.webp",
+      "large": "../assets/2026-en/page-41-large.webp",
+      "thumb": "../assets/2026-en/page-41-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 42,
+      "pdfPage": 22,
+      "side": "left",
+      "src": "../assets/2026-en/page-42.webp",
+      "large": "../assets/2026-en/page-42-large.webp",
+      "thumb": "../assets/2026-en/page-42-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 43,
+      "pdfPage": 22,
+      "side": "right",
+      "src": "../assets/2026-en/page-43.webp",
+      "large": "../assets/2026-en/page-43-large.webp",
+      "thumb": "../assets/2026-en/page-43-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 44,
+      "pdfPage": 23,
+      "side": "left",
+      "src": "../assets/2026-en/page-44.webp",
+      "large": "../assets/2026-en/page-44-large.webp",
+      "thumb": "../assets/2026-en/page-44-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 45,
+      "pdfPage": 23,
+      "side": "right",
+      "src": "../assets/2026-en/page-45.webp",
+      "large": "../assets/2026-en/page-45-large.webp",
+      "thumb": "../assets/2026-en/page-45-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 46,
+      "pdfPage": 24,
+      "side": "left",
+      "src": "../assets/2026-en/page-46.webp",
+      "large": "../assets/2026-en/page-46-large.webp",
+      "thumb": "../assets/2026-en/page-46-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 47,
+      "pdfPage": 24,
+      "side": "right",
+      "src": "../assets/2026-en/page-47.webp",
+      "large": "../assets/2026-en/page-47-large.webp",
+      "thumb": "../assets/2026-en/page-47-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 48,
+      "pdfPage": 25,
+      "side": "left",
+      "src": "../assets/2026-en/page-48.webp",
+      "large": "../assets/2026-en/page-48-large.webp",
+      "thumb": "../assets/2026-en/page-48-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 49,
+      "pdfPage": 25,
+      "side": "right",
+      "src": "../assets/2026-en/page-49.webp",
+      "large": "../assets/2026-en/page-49-large.webp",
+      "thumb": "../assets/2026-en/page-49-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 50,
+      "pdfPage": 26,
+      "side": "left",
+      "src": "../assets/2026-en/page-50.webp",
+      "large": "../assets/2026-en/page-50-large.webp",
+      "thumb": "../assets/2026-en/page-50-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 51,
+      "pdfPage": 26,
+      "side": "right",
+      "src": "../assets/2026-en/page-51.webp",
+      "large": "../assets/2026-en/page-51-large.webp",
+      "thumb": "../assets/2026-en/page-51-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 52,
+      "pdfPage": 27,
+      "side": "left",
+      "src": "../assets/2026-en/page-52.webp",
+      "large": "../assets/2026-en/page-52-large.webp",
+      "thumb": "../assets/2026-en/page-52-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 53,
+      "pdfPage": 27,
+      "side": "right",
+      "src": "../assets/2026-en/page-53.webp",
+      "large": "../assets/2026-en/page-53-large.webp",
+      "thumb": "../assets/2026-en/page-53-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 54,
+      "pdfPage": 28,
+      "side": "left",
+      "src": "../assets/2026-en/page-54.webp",
+      "large": "../assets/2026-en/page-54-large.webp",
+      "thumb": "../assets/2026-en/page-54-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 55,
+      "pdfPage": 28,
+      "side": "right",
+      "src": "../assets/2026-en/page-55.webp",
+      "large": "../assets/2026-en/page-55-large.webp",
+      "thumb": "../assets/2026-en/page-55-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 56,
+      "pdfPage": 29,
+      "side": "left",
+      "src": "../assets/2026-en/page-56.webp",
+      "large": "../assets/2026-en/page-56-large.webp",
+      "thumb": "../assets/2026-en/page-56-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 57,
+      "pdfPage": 29,
+      "side": "right",
+      "src": "../assets/2026-en/page-57.webp",
+      "large": "../assets/2026-en/page-57-large.webp",
+      "thumb": "../assets/2026-en/page-57-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 58,
+      "pdfPage": 30,
+      "side": "left",
+      "src": "../assets/2026-en/page-58.webp",
+      "large": "../assets/2026-en/page-58-large.webp",
+      "thumb": "../assets/2026-en/page-58-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 59,
+      "pdfPage": 30,
+      "side": "right",
+      "src": "../assets/2026-en/page-59.webp",
+      "large": "../assets/2026-en/page-59-large.webp",
+      "thumb": "../assets/2026-en/page-59-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 60,
+      "pdfPage": 31,
+      "side": "left",
+      "src": "../assets/2026-en/page-60.webp",
+      "large": "../assets/2026-en/page-60-large.webp",
+      "thumb": "../assets/2026-en/page-60-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 61,
+      "pdfPage": 31,
+      "side": "right",
+      "src": "../assets/2026-en/page-61.webp",
+      "large": "../assets/2026-en/page-61-large.webp",
+      "thumb": "../assets/2026-en/page-61-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 62,
+      "pdfPage": 32,
+      "side": "left",
+      "src": "../assets/2026-en/page-62.webp",
+      "large": "../assets/2026-en/page-62-large.webp",
+      "thumb": "../assets/2026-en/page-62-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 63,
+      "pdfPage": 32,
+      "side": "right",
+      "src": "../assets/2026-en/page-63.webp",
+      "large": "../assets/2026-en/page-63-large.webp",
+      "thumb": "../assets/2026-en/page-63-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 64,
+      "pdfPage": 33,
+      "side": "left",
+      "src": "../assets/2026-en/page-64.webp",
+      "large": "../assets/2026-en/page-64-large.webp",
+      "thumb": "../assets/2026-en/page-64-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 65,
+      "pdfPage": 33,
+      "side": "right",
+      "src": "../assets/2026-en/page-65.webp",
+      "large": "../assets/2026-en/page-65-large.webp",
+      "thumb": "../assets/2026-en/page-65-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 66,
+      "pdfPage": 34,
+      "side": "left",
+      "src": "../assets/2026-en/page-66.webp",
+      "large": "../assets/2026-en/page-66-large.webp",
+      "thumb": "../assets/2026-en/page-66-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 67,
+      "pdfPage": 34,
+      "side": "right",
+      "src": "../assets/2026-en/page-67.webp",
+      "large": "../assets/2026-en/page-67-large.webp",
+      "thumb": "../assets/2026-en/page-67-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 68,
+      "pdfPage": 35,
+      "side": "left",
+      "src": "../assets/2026-en/page-68.webp",
+      "large": "../assets/2026-en/page-68-large.webp",
+      "thumb": "../assets/2026-en/page-68-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 69,
+      "pdfPage": 35,
+      "side": "right",
+      "src": "../assets/2026-en/page-69.webp",
+      "large": "../assets/2026-en/page-69-large.webp",
+      "thumb": "../assets/2026-en/page-69-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 70,
+      "pdfPage": 36,
+      "side": "left",
+      "src": "../assets/2026-en/page-70.webp",
+      "large": "../assets/2026-en/page-70-large.webp",
+      "thumb": "../assets/2026-en/page-70-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 71,
+      "pdfPage": 36,
+      "side": "right",
+      "src": "../assets/2026-en/page-71.webp",
+      "large": "../assets/2026-en/page-71-large.webp",
+      "thumb": "../assets/2026-en/page-71-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    },
+    {
+      "number": 72,
+      "pdfPage": 37,
+      "side": "single",
+      "src": "../assets/2026-en/page-72.webp",
+      "large": "../assets/2026-en/page-72-large.webp",
+      "thumb": "../assets/2026-en/page-72-thumb.webp",
+      "width": 1200,
+      "height": 1697
+    }
+  ]
+}

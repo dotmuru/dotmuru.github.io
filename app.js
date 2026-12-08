@@ -1,4 +1,7 @@
 'use strict';
+const EN=document.documentElement.lang.startsWith('en'),EVP=EN?'en-':'';
+const T=EN?{cover:'Cover',back:'Back cover',pages:'Pages ',page:'Page ',hintCover:'Click the cover to open',hintSwipe:'Swipe to turn the pages',hintDrag:'Drag the corners or use ← →',alt:' of the 2026 portfolio by Murílio Gonçalves',goTo:'Go to page ',thumb:'Thumbnail of page ',fsNo:'Fullscreen is not available in this browser',fsExit:'Exit fullscreen',fsEnter:'Enter fullscreen',zoomAlt:'Enlarged page ',err:'The book could not be loaded. Please reload the page.'}
+:{cover:'Capa',back:'Contracapa',pages:'Páginas ',page:'Página ',hintCover:'Clique na capa para abrir',hintSwipe:'Deslize para folhear',hintDrag:'Arraste os cantos ou use ← →',alt:' do portfólio 2026 de Murílio Gonçalves',goTo:'Ir para página ',thumb:'Miniatura da página ',fsNo:'Tela cheia indisponível neste navegador',fsExit:'Sair da tela cheia',fsEnter:'Entrar em tela cheia',zoomAlt:'Ampliação da página ',err:'Não foi possível carregar o livro. Recarregue a página ou verifique os arquivos locais.'};
 const version = new URL(document.currentScript.src).search;
 const $ = (selector) => document.querySelector(selector);
 let manifest, flip, current = 0, rebuilding = false, resizeTimer;
@@ -17,22 +20,22 @@ function loadNearby() {
   }
 }
 let bookOpened=false,readMark=0;const zoomed=new Set();
-function trackZoom(indices){if(!window.goatcounter?.count||!indices.length)return;const pages=indices.map(i=>String(i+1).padStart(2,"0"));const key="zoom-pagina"+(pages.length>1?"s-":"-")+pages.join("-");if(zoomed.has(key))return;zoomed.add(key);window.goatcounter.count({path:key,title:"Zoom: "+(pages.length>1?"páginas ":"página ")+pages.join(" e "),event:true});}
-function trackReading(visible){if(!window.goatcounter?.count||!manifest||!visible.length)return;const pct=(Math.max(...visible)+1)/manifest.pageCount*100;for(const m of [25,50,75,100]){if(pct>=m&&m>readMark){readMark=m;window.goatcounter.count({path:"livro-"+m,title:"Leu "+m+"% do livro",event:true});}}}
+function trackZoom(indices){if(!window.goatcounter?.count||!indices.length)return;const pages=indices.map(i=>String(i+1).padStart(2,"0"));const key=EVP+"zoom-pagina"+(pages.length>1?"s-":"-")+pages.join("-");if(zoomed.has(key))return;zoomed.add(key);window.goatcounter.count({path:key,title:"Zoom: "+(pages.length>1?"páginas ":"página ")+pages.join(" e "),event:true});}
+function trackReading(visible){if(!window.goatcounter?.count||!manifest||!visible.length)return;const pct=(Math.max(...visible)+1)/manifest.pageCount*100;for(const m of [25,50,75,100]){if(pct>=m&&m>readMark){readMark=m;window.goatcounter.count({path:EVP+"livro-"+m,title:"Leu "+m+"% do livro",event:true});}}}
 function updateReader() {
   if (!flip || rebuilding) return;
   current = flip.getCurrentPageIndex();
-  if(current>0&&!bookOpened&&window.goatcounter?.count){bookOpened=true;window.goatcounter.count({path:"abriu-livro",title:"Abriu o livro",event:true});}
+  if(current>0&&!bookOpened&&window.goatcounter?.count){bookOpened=true;window.goatcounter.count({path:EVP+"abriu-livro",title:"Abriu o livro",event:true});}
   const visible = visibleIndices();
   trackReading(visible);
   host.dataset.orientation = flip.getOrientation();
   host.dataset.position = current === 0 ? 'front' : current === manifest.pageCount-1 ? 'back' : 'open';
-  $('#page-indicator').textContent = current===0 ? 'Capa' : current===manifest.pageCount-1 ? 'Contracapa' : 'Páginas '+visible.map(i=>String(i+1).padStart(2,'0')).join(' — ');
-  if(flip.getOrientation()==='portrait' && current>0 && current<manifest.pageCount-1) $('#page-indicator').textContent = 'Página '+String(current+1).padStart(2,'0');
+  $('#page-indicator').textContent = current===0 ? T.cover : current===manifest.pageCount-1 ? T.back : T.pages+visible.map(i=>String(i+1).padStart(2,'0')).join(' — ');
+  if(flip.getOrientation()==='portrait' && current>0 && current<manifest.pageCount-1) $('#page-indicator').textContent = T.page+String(current+1).padStart(2,'0');
   $('#previous').disabled = current === 0;
   $('#next').disabled = current === manifest.pageCount-1;
   $('#open-book').hidden = current !== 0;
-  $('#interaction-hint').textContent = current===0 ? 'Clique na capa para abrir' : flip.getOrientation()==='portrait' ? 'Deslize para folhear' : 'Arraste os cantos ou use ← →';
+  $('#interaction-hint').textContent = current===0 ? T.hintCover : flip.getOrientation()==='portrait' ? T.hintSwipe : T.hintDrag;
   loadNearby();
 }
 function buildBook() {
@@ -54,7 +57,7 @@ function buildBook() {
   const items=manifest.pages.map((page,i)=>{
     const element=document.createElement('div');element.className='page';element.dataset.index=i;
     if(i===0||i===manifest.pageCount-1) element.dataset.density='hard';
-    const img=document.createElement('img'); img.alt=(i===0?'Capa':i===manifest.pageCount-1?'Contracapa':'Página '+page.number)+' do portfólio 2026 de Murílio Gonçalves';img.width=page.width;img.height=page.height;img.draggable=false;img.decoding='async';
+    const img=document.createElement('img'); img.alt=(i===0?T.cover:i===manifest.pageCount-1?T.back:T.page+page.number)+T.alt;img.width=page.width;img.height=page.height;img.draggable=false;img.decoding='async';
     if(Math.abs(i-current)<6){img.src=page.src; if(i===current)img.fetchPriority='high';}
     element.append(img);book.append(element);return element;
   });
@@ -73,14 +76,14 @@ indexDialog.addEventListener('click',event=>{
 });
 $('#show-thumbnails').addEventListener('click',()=>{
   const container=$('#thumbnails');container.hidden=!container.hidden;$('#show-thumbnails').setAttribute('aria-expanded',String(!container.hidden));
-  if(container.childElementCount===0)for(const p of manifest.pages){const button=document.createElement('button');button.dataset.page=p.number-1;button.setAttribute('aria-label','Ir para página '+p.number);const img=document.createElement('img');img.src=p.thumb;img.alt='Miniatura da página '+p.number;img.loading='lazy';button.append(img,document.createTextNode(String(p.number).padStart(2,'0')));container.append(button);}
+  if(container.childElementCount===0)for(const p of manifest.pages){const button=document.createElement('button');button.dataset.page=p.number-1;button.setAttribute('aria-label',T.goTo+p.number);const img=document.createElement('img');img.src=p.thumb;img.alt=T.thumb+p.number;img.loading='lazy';button.append(img,document.createTextNode(String(p.number).padStart(2,'0')));container.append(button);}
 });
 async function toggleFullscreen(){
   try{if(document.fullscreenElement)await document.exitFullscreen();else if($('#reader').requestFullscreen)await $('#reader').requestFullscreen();}
-  catch(error){$('#interaction-hint').textContent='Tela cheia indisponível neste navegador';}
+  catch(error){$('#interaction-hint').textContent=T.fsNo;}
 }
 $('#fullscreen').addEventListener('click',toggleFullscreen);
-document.addEventListener('fullscreenchange',()=>{$('#fullscreen').setAttribute('aria-label',document.fullscreenElement?'Sair da tela cheia':'Entrar em tela cheia');});
+document.addEventListener('fullscreenchange',()=>{$('#fullscreen').setAttribute('aria-label',document.fullscreenElement?T.fsExit:T.fsEnter);});
 function setZoom(value){
   value=Math.min(300,Math.max(100,Number(value)));const view=$('#zoom-viewport'),images=$('#zoom-images');const old=parseFloat(images.style.width)||100;
   const x=(view.scrollLeft+view.clientWidth/2)/(view.clientWidth*old/100),y=(view.scrollTop+view.clientHeight/2)/(images.scrollHeight||1);
@@ -89,8 +92,8 @@ function setZoom(value){
 }
 function showZoom(){
   if(!manifest)return;const indices=visibleIndices();const container=$('#zoom-images');container.innerHTML='';container.style.width='100%';
-  for(const i of indices){const img=document.createElement('img');img.src=manifest.pages[i].large;img.alt='Ampliação da página '+(i+1);img.draggable=false;container.append(img);}
-  $('#zoom-label').textContent=indices.length>1?'Páginas '+indices.map(i=>i+1).join(' — '):'Página '+(indices[0]+1);
+  for(const i of indices){const img=document.createElement('img');img.src=manifest.pages[i].large;img.alt=T.zoomAlt+(i+1);img.draggable=false;container.append(img);}
+  $('#zoom-label').textContent=indices.length>1?T.pages+indices.map(i=>i+1).join(' — '):T.page+(indices[0]+1);
   $('#zoom-range').value=100;$('#zoom-percent').textContent='100%';trackZoom(indices);zoomDialog.showModal();$('#zoom-viewport').scrollTo(0,0);
 }
 $('#zoom-button').addEventListener('click',showZoom);$('#close-zoom').addEventListener('click',()=>zoomDialog.close());$('#zoom-range').addEventListener('input',event=>setZoom(event.target.value));$('#zoom-in').addEventListener('click',()=>setZoom(Number($('#zoom-range').value)+25));$('#zoom-out').addEventListener('click',()=>setZoom(Number($('#zoom-range').value)-25));
@@ -132,6 +135,6 @@ document.addEventListener('keydown',event=>{
 });
 window.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{if(manifest)buildBook();},180);});
 (async()=>{
-  try{const response=await fetch('book.json'+version,{cache:'no-cache'});if(!response.ok)throw Error('Metadados indisponíveis');manifest=await response.json();for(const p of manifest.pages)for(const k of ['src','large','thumb'])p[k]+=version;if(!window.St?.PageFlip)throw Error('Biblioteca indisponível');$('#total').textContent=manifest.pageCount;const start=location.hash.match(/^#pagina-(\d+)$/);if(start)current=Math.min(manifest.pageCount,Math.max(1,Number(start[1])))-1;buildBook();await host.querySelector('[data-index="'+current+'"] img').decode();$('#loading').hidden=true;}
-  catch(error){console.error(error);$('#loading').textContent='Não foi possível carregar o livro. Recarregue a página ou verifique os arquivos locais.';}
+  try{const response=await fetch('book.json'+version,{cache:'no-cache'});if(!response.ok)throw Error('Metadados indisponíveis');manifest=await response.json();for(const p of manifest.pages)for(const k of ['src','large','thumb'])p[k]+=version;if(!window.St?.PageFlip)throw Error('Biblioteca indisponível');$('#total').textContent=manifest.pageCount;const start=location.hash.match(/^#(?:pagina|page)-(\d+)$/);if(start)current=Math.min(manifest.pageCount,Math.max(1,Number(start[1])))-1;buildBook();await host.querySelector('[data-index="'+current+'"] img').decode();$('#loading').hidden=true;}
+  catch(error){console.error(error);$('#loading').textContent=T.err;}
 })();
