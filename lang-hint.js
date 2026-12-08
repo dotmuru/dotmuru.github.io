@@ -10,11 +10,11 @@
   const target=document.querySelector('.lang-switch a');
   if(!target)return;
   const css=document.createElement('style');
-  css.textContent='.lang-hint{position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:12px;max-width:calc(100vw - 32px);box-sizing:border-box;padding:7px 8px 7px 14px;background:#fff;border:1px solid #e2e0dc;border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.06);font:400 12px/1.2 "DM Sans",Arial,sans-serif;color:#4d4d4d;animation:lang-hint-in .4s ease both}'+
-    '.lang-hint a{color:#171716;font-weight:700;text-decoration:none;white-space:nowrap}.lang-hint a:hover{text-decoration:underline;text-underline-offset:3px}'+
-    '.lang-hint button{border:0;background:none;color:#8c8c8c;font:inherit;font-size:16px;line-height:1;padding:2px 6px;cursor:pointer}.lang-hint button:hover{color:#171716}'+
-    '@keyframes lang-hint-in{from{opacity:0;transform:translate(-50%,-6px)}}@media(prefers-reduced-motion:reduce){.lang-hint{animation:none}}'+
-    '@media(max-width:600px){.lang-hint{top:58px;left:16px;right:16px;transform:none;justify-content:space-between;border-radius:12px}@keyframes lang-hint-in{from{opacity:0}}}';
+  css.textContent='.lang-hint{position:fixed;top:24px;left:50%;transform:translateX(-50%);z-index:40;display:flex;align-items:baseline;gap:14px;max-width:calc(100vw - 260px);box-sizing:border-box;padding:0 4px;background:var(--color-background,#fff);font:var(--font-secondary-weight,400) 11px/1.4 var(--font-secondary,"DM Sans Portfolio",sans-serif);color:var(--color-navigation,#595955);animation:lang-hint-in .5s ease both}'+
+    '.lang-hint a{color:var(--color-controls,#171716);text-decoration:none;white-space:nowrap;margin-left:6px}.lang-hint a:hover,.lang-hint a:focus-visible{text-decoration:underline;text-underline-offset:4px}'+
+    '.lang-hint button{border:0;background:none;color:var(--color-controls,#171716);font:inherit;font-size:13px;line-height:1;padding:0 2px;cursor:pointer;opacity:.55}.lang-hint button:hover,.lang-hint button:focus-visible{opacity:1}'+
+    '@keyframes lang-hint-in{from{opacity:0}}@media(prefers-reduced-motion:reduce){.lang-hint{animation:none}}'+
+    '@media(max-width:600px){.lang-hint{top:60px;left:24px;right:24px;max-width:none;transform:none;justify-content:space-between;padding:0;font-size:10.5px}}';
   const bar=document.createElement('div');
   bar.className='lang-hint';bar.setAttribute('role','note');
   bar.lang=EN?'pt-BR':'en';
