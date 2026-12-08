@@ -16,7 +16,8 @@ function loadNearby() {
     if (img && !img.getAttribute('src')) img.src = manifest.pages[i].src;
   }
 }
-let bookOpened=false,readMark=0;
+let bookOpened=false,readMark=0;const zoomed=new Set();
+function trackZoom(indices){if(!window.goatcounter?.count||!indices.length)return;const pages=indices.map(i=>String(i+1).padStart(2,"0"));const key="zoom-pagina"+(pages.length>1?"s-":"-")+pages.join("-");if(zoomed.has(key))return;zoomed.add(key);window.goatcounter.count({path:key,title:"Zoom: "+(pages.length>1?"páginas ":"página ")+pages.join(" e "),event:true});}
 function trackReading(visible){if(!window.goatcounter?.count||!manifest||!visible.length)return;const pct=(Math.max(...visible)+1)/manifest.pageCount*100;for(const m of [25,50,75,100]){if(pct>=m&&m>readMark){readMark=m;window.goatcounter.count({path:"livro-"+m,title:"Leu "+m+"% do livro",event:true});}}}
 function updateReader() {
   if (!flip || rebuilding) return;
@@ -90,7 +91,7 @@ function showZoom(){
   if(!manifest)return;const indices=visibleIndices();const container=$('#zoom-images');container.innerHTML='';container.style.width='100%';
   for(const i of indices){const img=document.createElement('img');img.src=manifest.pages[i].large;img.alt='Ampliação da página '+(i+1);img.draggable=false;container.append(img);}
   $('#zoom-label').textContent=indices.length>1?'Páginas '+indices.map(i=>i+1).join(' — '):'Página '+(indices[0]+1);
-  $('#zoom-range').value=100;$('#zoom-percent').textContent='100%';zoomDialog.showModal();$('#zoom-viewport').scrollTo(0,0);
+  $('#zoom-range').value=100;$('#zoom-percent').textContent='100%';trackZoom(indices);zoomDialog.showModal();$('#zoom-viewport').scrollTo(0,0);
 }
 $('#zoom-button').addEventListener('click',showZoom);$('#close-zoom').addEventListener('click',()=>zoomDialog.close());$('#zoom-range').addEventListener('input',event=>setZoom(event.target.value));$('#zoom-in').addEventListener('click',()=>setZoom(Number($('#zoom-range').value)+25));$('#zoom-out').addEventListener('click',()=>setZoom(Number($('#zoom-range').value)-25));
 let pan=null;const viewport=$('#zoom-viewport');
